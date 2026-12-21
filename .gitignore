@@ -1,0 +1,4 @@
+.claude/settings.local.json
+CLAUDE.local.md
+production/session-state/*.tmp
+.DS_Store
