@@ -1,5 +1,9 @@
 # App Studio
 
+> **English summary** — A Claude Code project template that runs a solo app project like a small company: 15 subagents (4 directors, 5 leads, 6 specialists incl. **marketing**: growth-director, aso-specialist, content-marketer) and 16 slash-command skills. Work flows through five **approval gates** (G1 Concept → G2 Spec → G3 Build-ready → G4 QA → G5 Launch): a director gives APPROVE / CONCERNS / REJECT, then *you* approve, and the result is logged in `production/gates/`. Agents never commit, push, or submit to stores on their own. Default stack assumption is Flutter; edit `CLAUDE.md` to change it. Agent prompts and replies are written in Korean. Status: early, being refined by real use. Structure adapted from [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (MIT). Quick start: copy `.claude/`, `production/`, `docs/` into your app repo (merge `CLAUDE.md` by hand), run `claude`, then `/start`.
+
+---
+
 1인 앱 개발용 Claude Code 팀 템플릿. 기획·디자인·개발·QA·**마케팅**·출시를 15명의 서브에이전트가 나눠 맡고, **게이트(G1~G5)마다 디렉터 판정 → 사용자 승인**을 거쳐요.
 구조는 [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)(MIT)에서 가져와 앱 팀용으로 새로 썼어요.
 
