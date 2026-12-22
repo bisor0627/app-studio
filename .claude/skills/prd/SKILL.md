@@ -9,3 +9,5 @@ allowed-tools: Read, Glob, Grep, Write, Edit, Agent
 3. `analytics-lead`에게 성공지표→이벤트 초안을 병렬로 시켜요.
 4. 초안 요약을 보여주고 열린 질문을 사용자에게 물어요. 승인 후 `docs/product/<기능>-prd.md`, `...-events.md` 저장.
 5. 다음: `/design-spec <기능>`.
+
+> 사용자 승인을 요청하기 전에 `/html-brief`로 읽을 페이지를 만들어 열어요 (CLAUDE.md '사용자가 읽는 문서').

@@ -8,3 +8,5 @@ allowed-tools: Read, Glob, Grep, Write, Edit, Bash, Agent
 2. G4 기록과 `docs/marketing/aso-*.md`, `launch-*.md`가 있는지 확인해요.
 3. `growth-director`(+필요 시 `product-director`)에게 **G5** 판정을 요청해요.
 4. **스토어 제출·릴리즈 버튼은 누르지 않아요.** 정확한 절차를 안내하거나, 사용자가 명시하면 그 한 가지 동작만 실행해요.
+
+> 사용자 승인을 요청하기 전에 `/html-brief`로 읽을 페이지를 만들어 열어요 (CLAUDE.md '사용자가 읽는 문서').
