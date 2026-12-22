@@ -9,3 +9,5 @@ allowed-tools: Read, Glob, Grep, Write, Edit, WebSearch, Agent
 3. 브리프 초안(문제·타깃·차별점·MVP 범위·제외 범위·성공지표)을 보여주고 선택지 2~3안 + 추천을 줘요.
 4. 승인 후 `docs/product/<이름>-brief.md` 저장 → `product-director`에게 **G1** 판정 요청 → `production/gates/G1-<날짜>-<이름>.md` 기록 → 사용자 최종 승인.
 5. 다음: `/prd <이름>`.
+
+> 사용자 승인을 요청하기 전에 `/html-brief`로 읽을 페이지를 만들어 열어요 (CLAUDE.md '사용자가 읽는 문서').

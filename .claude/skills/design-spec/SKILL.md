@@ -9,3 +9,5 @@ allowed-tools: Read, Glob, Grep, Write, Edit, WebSearch, Agent
 3. 위가 승인되면 `ui-designer` → 토큰·컴포넌트·다크모드·접근성 스펙(Figma 링크 있으면 반영).
 4. `design-director`와 `product-director`에게 **G2** 판정을 병렬로 요청해요. REJECT면 해당 단계로 되돌려요.
 5. 저장 경로(승인 후): `docs/design/<기능>-ux.md`, `docs/design/<기능>-ui.md`, 게이트 기록. 다음: `/tech-plan <기능>`.
+
+> 사용자 승인을 요청하기 전에 `/html-brief`로 읽을 페이지를 만들어 열어요 (CLAUDE.md '사용자가 읽는 문서').
